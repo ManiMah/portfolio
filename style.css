@@ -25,11 +25,11 @@ img{
 body { 
     background-color: black;
     color: #faebd7;
-    min-width: min(10rem,5%);
+    width: 100%;
 }
 
 section {
-    min-width: min(1rem,10%);  
+    min-width: min(2rem,10%);  
 }
 
 .header{
@@ -391,12 +391,6 @@ section {
     
 }
 @media (max-width: 995px){
-    header{
-        padding: 1rem 3%;
-    }
-    section{
-        padding: 5rem 3% 1rem;
-    }
     .footer{
         padding:1rem 3%;
     }
@@ -410,7 +404,7 @@ section {
         display:block;
     }
     .navbar {
-        position: absolute;
+        position: fixed;
         padding: 0.7rem;
         top:2%;
         right: -100%;
@@ -454,7 +448,7 @@ section {
         font-size: 10px;
     }
     .navbar {
-        position: absolute;
+        position: fixed;
         padding: 0.7rem;
         top:1%;
         right: -100%;
@@ -473,4 +467,5 @@ section {
         justify-content: center;
         align-items: center;
     }
+
 }

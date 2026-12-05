@@ -16,10 +16,10 @@ window.onscroll = () =>{
 document.addEventListener('contextmenu', (event) => event.preventDefault());
 document.addEventListener('dragstart', event => event.preventDefault());
 
-//Bulk typing text effect start
+//Bulk typing start
 const bulkTyping= document.querySelector(".multiTextAbout");
 const bulkTexts = [
-    "Welcome, my name is Manish Mahapatra. Currently, I am in the final year pursuing my Bachelor of Technology in Computer Science and Engineering. My interests lie in the fields of software development, computer technology ,coding , cyber security , cloud computing etc. Throughout my academic journey, I have learned the skills required in these fields.\n",
+    "Welcome, my name is Manish Mahapatra. Currently, I am pursuing Masters of Technology in Computer Science and Engineering at National Institute of Technology. My interests lie in the fields of software development, computer technology ,coding , cyber security , cloud computing etc. Throughout my academic journey, I have learned the skills required in these fields.\n",
     "Now, I am ready to utilize my skills to solve problems and contribute. In fact, one of my achievements is contributing to free and open source projects like Libre Office to solve bugs.\n",
     "I am excited about the opportunities that lie ahead in my life and look forward to continue my journey in the field of technology and software.\n",
     "Currently, I am available for hire. Please feel free to reach out to me to discuss how my skills and experiences can enhance your projects, team or organisation.\n", 
@@ -40,7 +40,7 @@ function typeWriter() {
             // Wait before typingnext line
             setTimeout(() => {
                 bIndex = 0;
-                bulkTyping.textContent += '\n'; // Add a new line for the next text
+                bulkTyping.textContent += '\n'; 
                 bTextIndex++;
                 typeWriter();
             }, 1000); // Adjust the delay before the next text
@@ -55,7 +55,7 @@ function typeWriter() {
     }
 }
 typeWriter();
-//Bulk typing text effect end
+
 
 
 // Typing effect with backspace delete 
